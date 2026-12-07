@@ -1,4 +1,5 @@
 = next =
+iOS: sentry-cocoa 9.36.1 (it was 9.36.0)
 iOS: sentry-cocoa 9.36.0 (it was 9.34.0)
 
 = 0.4.1 =
