@@ -5,7 +5,7 @@
 // version is the one the root Package.swift pins; test/unit/platform-parity.test.mjs keeps the two equal.
 import PackageDescription
 
-let sentryCocoaVersion: Version = "9.36.0"
+let sentryCocoaVersion: Version = "9.36.1"
 
 let package = Package(
     name: "SentrySdk",
