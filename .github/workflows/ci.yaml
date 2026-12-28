@@ -36,7 +36,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
       - run: node --test test/unit/platform-parity.test.mjs
@@ -131,7 +131,7 @@ jobs:
         with:
           # the whole history: the tag goes on the commit that first carried the version
           fetch-depth: 0
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           # npm 11.5 or newer is needed for trusted publishing
           node-version: 24
