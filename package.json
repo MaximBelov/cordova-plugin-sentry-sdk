@@ -58,7 +58,7 @@
     "cordova-android": "^15.1.0",
     "cordova-ios": "^8.1.1",
     "cordova-paramedic": "npm:cordova-paramedic-hotfix@2.0.0-hotfix.2",
-    "typescript": "~7.0.2"
+    "typescript": "~7.1.2"
   },
   "bugs": {
     "url": "https://github.com/MaximBelov/cordova-plugin-sentry-sdk/issues"
