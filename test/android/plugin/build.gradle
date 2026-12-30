@@ -42,7 +42,7 @@ android {
 dependencies {
     // the same versions plugin.xml declares for an app, and the artifact an app gets unless it asks for the NDK
     implementation 'org.apache.cordova:framework:15.1.0'
-    implementation 'io.sentry:sentry-android-core:8.68.0'
+    implementation 'io.sentry:sentry-android-core:8.69.1'
     testImplementation 'junit:junit:4.13.2'
     testImplementation 'org.robolectric:robolectric:4.18.1'
     testImplementation 'androidx.test:core:1.7.0'
